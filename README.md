@@ -139,6 +139,7 @@
 ---
 
 ## 📫 Connect
+[![Twitter](https://img.shields.io/badge/Twitter-@dev_RahulMaida-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://x.com/dev_RahulMaida)
 
 [![GitHub](https://img.shields.io/badge/GitHub-devrahulmaida--sketch-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/devrahulmaida-sketch)
 [![Email](https://img.shields.io/badge/Email-dev.rahulmaida%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:dev.rahulmaida@gmail.com)
